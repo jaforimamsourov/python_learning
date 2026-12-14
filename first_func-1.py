@@ -21,23 +21,23 @@ welcome()
 
 
 # <-- Task: Create a student_info() Function -- > 
-
-# def student_info():
-#     student_name = input("Enter Student Name : ")
-#     Age = int(input("Enter Student Age : "))
-#     print(f"Mr. {student_name} is learning Python Proggraming And his/her goal is become a developer. He/she is just {Age} years old.! ")
-
-# student_info()
-
+# 
+def student_info():
+    student_name = input("Enter Student Name : ")
+    Age = int(input("Enter Student Age : "))
+    print(f"Mr. {student_name} is learning Python Proggraming And his/her goal is become a developer. He/she is just {Age} years old.! ")
+# 
+student_info()
+# 
 # <-- Task: Create a student_info() Function -- > 
-
+# 
 # [
 # Student Name: Sowrov
 # Age: 22
 # Learning: Python Programming
 # Goal: Become a Python Developer
 # ]
-
+# 
 def student_info():
     print("Student Name : Sowrov")
     print("Age : 22")
@@ -84,3 +84,20 @@ def calculate_bill(price, quantity):
     print(f"Vat '+5%' = {vat}")
     print(f"Your final Bill = {Final_bill} BDT only.")
 calculate_bill(500,3)
+
+"""Task: Shopping Discount Calculator
+একটি দোকানে একজন customer কিছু Product কিনেছে।
+- Product Price = 2000 BDT
+- Quantity = 3
+- Discount = 10%
+তোমার কাজ:
+1. Total Price বের করবে।
+2. Discount Amount বের করবে।
+3. Discount বাদ দিয়ে Final Bill বের করবে।"""
+
+def calculate_discount(price,quantity):
+    Total_price = price * quantity
+    Discount = Total_price *(10/100)
+    Final_bill = Total_price - Discount
+    print(f"Your final bill = {Final_bill}, Discount amount = {Discount}")
+calculate_discount(int(input("Enter product price : ")), int(input("Enter product quantity : ")))
